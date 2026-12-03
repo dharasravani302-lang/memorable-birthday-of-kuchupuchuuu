@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Book of Us - Chandhini ♡</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ background:#ddc9ae;
+ color:#674a37;
+ font-family:Georgia,serif;
+}
+
+.page{
+ display:none;
+ max-width:850px;
+ min-height:95vh;
+ margin:15px auto;
+ padding:35px 22px;
+ background:#f8efdf;
+ border:8px double #c8aa86;
+ text-align:center;
+ box-shadow:0 5px 20px #73543b33;
+}
+
+.page.active{display:block}
+
+h1,h2{
+ color:#a56d76;
+ font-weight:normal;
+ font-style:italic;
+}
+
+h1{font-size:clamp(40px,8vw,68px)}
+h2{font-size:35px}
+
+p{
+ font-size:18px;
+ line-height:1.8;
+}
+
+.decoration{
+ font-size:30px;
+ color:#bd8790;
+ margin:15px;
+}
+
+button{
+ padding:12px 22px;
+ margin:8px;
+ background:#a76d78;
+ color:white;
+ border:1px solid #8f5c65;
+ font-family:Georgia,serif;
+ font-size:16px;
+ cursor:pointer;
+}
+
+button.light{
+ background:transparent;
+ color:#80574d;
+}
+
+.frame{
+ max-width:520px;
+ margin:25px auto;
+ padding:12px 12px 22px;
+ background:#fffaf0;
+ box-shadow:0 4px 15px #8c715044;
+ transform:rotate(-1deg);
+}
+
+.frame img{
+ width:100%;
+ max-height:420px;
+ object-fit:contain;
+ display:block;
+ background:#eee0cd;
+}
+
+.frame small{
+ display:block;
+ margin-top:13px;
+ font-size:15px;
+}
+
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
+ gap:18px;
+ margin:25px auto;
+}
+
+.gallery .frame{
+ width:100%;
+ margin:0;
+}
+
+.gallery .frame img{
+ height:170px;
+ object-fit:cover;
+}
+
+.upload{
+ margin:20px auto;
+ padding:20px;
+ border:2px dashed #c49b91;
+ background:#fff8ec;
+ max-width:600px;
+}
+
+input{
+ max-width:100%;
+ margin:12px;
+}
+
+video{
+ width:100%;
+ max-height:350px;
+ margin-top:15px;
+}
+
+.letter{
+ background:#fff8e9;
+ padding:20px;
+ text-align:left;
+ line-height:1.9;
+ border:1px solid #dec6a5;
+}
+
+.footer{
+ margin-top:35px;
+ color:#a47e70;
+ font-size:14px;
+}
+
+@media(max-width:550px){
+ .page{
+  margin:5px;
+  padding:28px 15px;
+ }
+ .gallery{
+  grid-template-columns:repeat(2,minmax(0,1fr));
+ }
+}
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: WELCOME -->
+
+<section class="page active" id="p1">
+
+<div class="decoration">✿ ♡ ❀ ♡ ✿</div>
+
+<p>A little surprise made with love</p>
+
+<h1>A Little Book<br>of Us</h1>
+
+<p>For my dearest Chandhini ♡</p>
+
+<hr>
+
+<p>
+Some friendships become the most beautiful chapters
+of our lives. I made this little book just for you,
+filled with memories, love and a tiny surprise.
+</p>
+
+<h2>Are you ready for the surprise?</h2>
+
+<button onclick="go(2)">YES! Show me ♡</button>
+
+<button class="light"
+onclick="document.getElementById('noMsg').hidden=false">
+NO 🙈
+</button>
+
+<p id="noMsg" hidden>
+Hyyy Chandhiniii! 🥺 You don't like my surprise ahh?
+I made this with so much love. Give it one chance naa! ❤️
+</p>
+
+<div class="footer">A keepsake made just for you · 01</div>
+
+</section>
+
+
+<!-- PAGE 2: FIRST PHOTO -->
+
+<section class="page" id="p2">
+
+<div class="decoration">🌷 ♡ 🌷</div>
+
+<p>Our beautiful beginning</p>
+
+<h2>Our First Picture</h2>
+
+<p>
+Intermediate 1st Year — The first picture we took together.
+A memory I'll always treasure. ♡
+</p>
+
+<div class="frame">
+
+<img src="first.jpeg"
+alt="Our first picture together">
+
+<small>
+Our First Picture — Intermediate 1st Year ♡
+</small>
+
+</div>
+
+<p>
+One little picture, so many memories behind it.
+</p>
+
+<button onclick="go(1)">← Back</button>
+<button onclick="go(3)">Next Page →</button>
+
+</section>
+
+
+<!-- PAGE 3: PHOTO GALLERY -->
+
+<section class="page" id="p3">
+
+<div class="decoration">♡ ✿ ♡</div>
+
+<h2>Our Memory Gallery</h2>
+
+<p>
+Every picture has a story. Here are some of my favourite
+little moments with you.
+</p>
+
+<div class="gallery">
+
+<div class="frame">
+<img src="photo2.jpeg" alt="Memory 2">
+<small>A moment to remember ♡</small>
+</div>
+
+<div class="frame">
+<img src="photo3.jpeg" alt="Memory 3">
+<small>Little things, forever</small>
+</div>
+
+<div class="frame">
+<img src="photo4.jpeg" alt="Memory 4">
+<small>Beautiful memories 🌷</small>
+</div>
+
+<div class="frame">
+<img src="photo5.jpeg" alt="Memory 5">
+<small>Our happy moments ♡</small>
+</div>
+
+<div class="frame">
+<img src="photo6.jpeg" alt="Memory 6">
+<small>Forever special</small>
+</div>
+
+<div class="frame">
+<img src="photo7.jpeg" alt="Memory 7">
+<small>One for the memories</small>
+</div>
+
+<div class="frame">
+<img src="photo8.jpeg" alt="Memory 8">
+<small>Always treasured ♡</small>
+</div>
+
+</div>
+
+<div class="upload">
+
+<h3>Add More Pictures ♡</h3>
+
+<p>Select additional photos from your gallery</p>
+
+<input type="file"
+accept="image/*"
+multiple
+onchange="addPhotos(event)">
+
+</div>
+
+<div class="gallery" id="extraGallery"></div>
+
+<button onclick="go(2)">← Back</button>
+<button onclick="go(4)">Next Page →</button>
+
+</section>
+
+
+<!-- PAGE 4: FRIENDSHIP STORY -->
+
+<section class="page" id="p4">
+
+<div class="decoration">🌸 ♡ 🌸</div>
+
+<h2>The Story of Us</h2>
+
+<p>
+Some people enter our lives without us knowing
+how important they will become.
+</p>
+
+<p>
+Our conversations, silly moments, laughter and
+all the little memories have become beautiful
+parts of my life.
+</p>
+
+<p>
+Years may pass, life may change, but some
+friendships will always have a special place
+in our hearts.
+</p>
+
+<div class="frame">
+<p>
+"Some chapters are too special to ever be forgotten." ♡
+</p>
+</div>
+
+<button onclick="go(3)">← Back</button>
+<button onclick="go(5)">Next Page →</button>
+
+</section>
+
+
+<!-- PAGE 5: LETTER -->
+
+<section class="page" id="p5">
+
+<div class="decoration">♡ ❀ ♡</div>
+
+<h2>Dear Chandhini...</h2>
+
+<div class="letter">
+
+<p>
+I don't know if words will ever be enough to explain
+how much you mean to me.
+</p>
+
+<p>
+You are not just a friend in my life.
+You are someone who has become a beautiful
+part of my journey.
+</p>
+
+<p>
+When I think about us, I remember the happiness,
+the laughter, the silly moments and all those
+little things that made our friendship special.
+</p>
+
+<p>
+Time passes, life changes, and we all grow in
+different ways. But some people will always have
+a special place in our hearts.
+</p>
+
+<p>
+I hope life gives you every happiness you deserve.
+I hope you achieve everything you've ever dreamed of.
+And I hope you never forget how special you are.
+</p>
+
+<p>
+Thank you for being a part of my story.
+Thank you for all the memories.
+</p>
+
+<p>
+No matter how many pages life writes ahead,
+I'll always treasure the chapters that have you in them.
+</p>
+
+<p>
+With lots of love,<br>
+<b>Your forever friend ♡</b>
+</p>
+
+</div>
+
+<button onclick="go(4)">← Back</button>
+<button onclick="go(6)">One Last Surprise →</button>
+
+</section>
+
+
+<!-- PAGE 6: BIRTHDAY VIDEO -->
+
+<section class="page" id="p6">
+
+<div class="decoration">🎀 ♡ 🎀</div>
+
+<h2>A Special Birthday Video</h2>
+
+<p>
+A little video filled with love and memories.
+</p>
+
+<video controls>
+<source src="birthday.mp4" type="video/mp4">
+Your browser does not support video.
+</video>
+
+<div class="upload">
+
+<h3>Preview Another Video</h3>
+
+<input type="file"
+accept="video/*"
+onchange="previewVideo(event)">
+
+<video id="extraVideo" controls hidden></video>
+
+</div>
+
+<button onclick="go(5)">← Back</button>
+<button onclick="go(7)">Final Page →</button>
+
+</section>
+
+
+<!-- PAGE 7: FINAL BIRTHDAY WISH -->
+
+<section class="page" id="p7">
+
+<div class="decoration">🌷 ✿ 🌷 ✿ 🌷</div>
+
+<p>And finally...</p>
+
+<h1>Happy Birthday,<br>Chandhini! ♡</h1>
+
+<div class="frame">
+
+<h2>To My Special Person</h2>
+
+<p>
+May your days be filled with happiness,
+your dreams come true, and your smile
+never fade.
+</p>
+
+<p>
+Thank you for being a beautiful part
+of my life.
+</p>
+
+<p>
+Forever grateful for you.
+Forever cherishing us. ♡
+</p>
+
+</div>
+
+<p>
+Some friendships are forever chapters.
+Ours will always be one of my favourites.
+</p>
+
+<button onclick="go(1)">Read Our Story Again ↺</button>
+
+<div class="footer">
+Made with love, just for Chandhini ♡
+</div>
+
+</section>
+
+
+<script>
+
+function go(n){
+
+ document.querySelectorAll('.page').forEach(
+  page=>page.classList.remove('active')
+ );
+
+ document.getElementById('p'+n).classList.add('active');
+
+ window.scrollTo({top:0,behavior:'smooth'});
+
+}
+
+
+// Additional photos preview
+
+function addPhotos(event){
+
+ const gallery=document.getElementById('extraGallery');
+
+ [...event.target.files].forEach(file=>{
+
+  const frame=document.createElement('div');
+  frame.className='frame';
+
+  const img=document.createElement('img');
+  img.src=URL.createObjectURL(file);
+
+  const caption=document.createElement('small');
+  caption.textContent='Another beautiful memory ♡';
+
+  frame.append(img,caption);
+  gallery.append(frame);
+
+ });
+
+}
+
+
+// Additional video preview
+
+function previewVideo(event){
+
+ const file=event.target.files[0];
+
+ if(file){
+
+  const video=document.getElementById('extraVideo');
+
+  video.src=URL.createObjectURL(file);
+  video.hidden=false;
+
+ }
+
+}
+
+</script>
+
+</body>
+</html>
